@@ -1,6 +1,12 @@
 * Create a new linux user called `lorica`.
 * Download the `lorica` executable to `/opt/lorica/`
-* Create a new file, `lorica.service`, in `/etc/systemd/system`:
+* Create a new file, `lorica`, in `/etc/sysconfig/`:
+```
+LORICA_ACCESSID="youraccessid"
+LORICA_ALLOWEDORIGINS="http://ares.myuni.edu;https://ares.myuni.edu"
+LORICA_SECRETKEY="yoursecretkey"
+```
+* Create a new file, `lorica.service`, in `/etc/systemd/system/`:
 ```
 [Unit]
 Description=Lorica Summon API Proxy
